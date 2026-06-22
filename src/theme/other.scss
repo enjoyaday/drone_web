@@ -1,0 +1,84 @@
+/* 全局隐藏原生滚动条，使用 el-scrollbar 自定义滚动条 */
+::-webkit-scrollbar {
+	width: 0 !important;
+	height: 0 !important;
+}
+* {
+	scrollbar-width: none !important;
+	-ms-overflow-style: none !important;
+}
+
+/* wangeditor 富文本编辑器
+------------------------------- */
+.editor-container {
+	z-index: 10; // 用于 wangeditor 点击全屏时
+	.w-e-toolbar {
+		border: 1px solid var(--el-border-color-light, #ebeef5) !important;
+		border-bottom: 1px solid var(--el-border-color-light, #ebeef5) !important;
+		border-top-left-radius: 3px;
+		border-top-right-radius: 3px;
+		z-index: 2 !important;
+	}
+	.w-e-text-container {
+		border: 1px solid var(--el-border-color-light, #ebeef5) !important;
+		border-top: none !important;
+		border-bottom-left-radius: 3px;
+		border-bottom-right-radius: 3px;
+		z-index: 1 !important;
+	}
+}
+
+[data-theme='dark'] {
+	// textarea - css vars
+	--w-e-textarea-bg-color: var(--el-color-white) !important;
+	--w-e-textarea-color: var(--el-text-color-primary) !important;
+
+	// toolbar - css vars
+	--w-e-toolbar-color: var(--el-text-color-primary) !important;
+	--w-e-toolbar-bg-color: var(--el-color-white) !important;
+	--w-e-toolbar-active-color: var(--el-text-color-primary) !important;
+	--w-e-toolbar-active-bg-color: var(--next-color-menu-hover) !important;
+	--w-e-toolbar-border-color: var(--el-border-color-light, #ebeef5) !important;
+
+	// modal - css vars
+	--w-e-modal-button-bg-color: var(--el-color-primary) !important;
+	--w-e-modal-button-border-color: var(--el-color-primary) !important;
+}
+
+.border-box{
+	position: relative;
+	width:100px;
+	height:100px;
+	background: #fff;
+	border: 2px solid #00a1ff;
+}
+.border-box::before {
+	position: absolute;
+	top: -2px;
+	bottom: -2px;
+	left: 10px;
+	width: calc(100% - 20px);
+	content: "";
+	border-top: 2px solid #fff;
+	border-bottom: 3px solid #fff;
+	z-index: 0;
+}
+.border-box::after {
+	position: absolute;
+	top: 10px;
+	right: -2px;
+	left: -2px;
+	height: calc(100% - 20px);
+	content: "";
+	border-right: 3px solid #fff;
+	border-left: 2px solid #fff;
+	z-index: 0;
+}
+.view-title{
+	font-size: 14px;
+	padding-right: 8px;
+	color: #adadad;
+}
+.view-content{
+	font-size: 14px;
+}

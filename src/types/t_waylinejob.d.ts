@@ -1,0 +1,21 @@
+declare interface WaylineJobType {
+id:number;
+jobId:string;
+name:string;
+fileId:string;
+dockSn:string;
+workspaceId:string;
+taskType:number;
+waylineType:number;
+executeTime:date;
+completedTime:date;
+username:string;
+beginTime:date;
+endTime:date;
+errorCode:number;
+status:number;
+rthAltitude:number;
+outOfControl:number;
+mediaCount:number;
+parentId:string;
+}

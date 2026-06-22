@@ -1,0 +1,66 @@
+.compass {
+    right: 10px;
+    top: 20px;
+    width: 98px;
+    height: 98px;
+}
+
+.compass-outer-ring-background {
+    top: 0px;
+    left: 0px;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    border: 20px solid rgb(63, 72, 84, 1.0);
+}
+
+.compass-outer-ring {
+    width: 95px;
+    height: 95px;
+    fill: rgb(63, 72, 84, 1.0);
+}
+
+.compass-gyro {
+    width: 95px;
+    height: 95px;
+    top: 36px;
+    left: 35px;
+    fill: rgb(63, 72, 84);
+}
+
+.compass-rotation-marker {
+    width: 95px;
+    height: 95px;
+    fill: #1890ff;
+    z-index: 10;
+}
+
+.compass-gyro-background {
+    top: 31px;
+    left: 31px;
+    background-color: #fff;
+}
+
+.compass-gyro-background:hover+.compass-gyro {
+    fill: #1890ff;
+}
+
+.navigation-controls {
+    top: 120px;
+    width: 30px;
+    right: 44px;
+    background-color: rgb(63, 72, 84);
+    border-radius: 10px;
+}
+
+
+.navigation-control {
+    border: none;
+}
+
+.distance-legend {
+    background-color: rgb(63, 72, 84);
+    border-radius: 0px;
+    left: 5px;
+    bottom: 5px;
+}

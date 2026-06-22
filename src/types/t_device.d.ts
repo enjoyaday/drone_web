@@ -1,0 +1,22 @@
+declare interface DeviceType {
+id:number;
+deviceSn:string;
+deviceName:string;
+userId:string;
+nickname:string;
+workspaceId:string;
+deviceType:number;
+subType:number;
+domain:number;
+firmwareVersion:string;
+compatibleStatus:number;
+version:string;
+deviceIndex:string;
+childSn:string;
+boundTime:date;
+boundStatus:number;
+loginTime:date;
+deviceDesc:string;
+urlNormal:string;
+urlSelect:string;
+}
